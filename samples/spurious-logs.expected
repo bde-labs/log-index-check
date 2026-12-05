@@ -1,0 +1,4 @@
+tail-unverifiable info: numbering cannot show a missing log after the last one
+spurious-log error: block: 3 bits set by the logs are not in the block bloom; first from log[1]
+bloom-power info: block: 2 of 3 logs would not change this bloom if dropped
+summary: form=logs logs=3 errors=1 info=2

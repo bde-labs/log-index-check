@@ -1,0 +1,5 @@
+tail-unverifiable info: numbering cannot show a missing log after the last one
+bloom-power info: block: 1 of 3 logs would not change this bloom if dropped
+bloom-power info: receipt[0]: 1 of 2 logs would not change this bloom if dropped
+bloom-power info: receipt[2]: 0 of 1 logs would not change this bloom if dropped
+summary: form=receipts logs=3 receipts=3 errors=0 info=4

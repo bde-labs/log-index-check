@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -t .
+for name in clean-receipts clean-logs bad-receipts bad-shape spurious-logs; do
+  want=1
+  case "$name" in clean-*) want=0 ;; esac
+  status=0
+  out=$(python3 -B -m log_index_check "samples/$name.json") || status=$?
+  [ "$status" -eq "$want" ]
+  [ "$out" = "$(cat "samples/$name.expected")" ]
+done
+status=0
+python3 -B -m log_index_check samples/removed.json > /dev/null 2>&1 || status=$?
+[ "$status" -eq 2 ]
+[ -z "$(find . \( -name __pycache__ -o -name '*.pyc' \) -print)" ]
