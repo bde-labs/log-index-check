@@ -1,0 +1,4 @@
+tail-unverifiable info: numbering cannot show a missing log after the last one
+block-bloom-equal info: block: rebuilt bloom equals the block bloom
+bloom-power info: block: 1 of 3 logs would not change this bloom if dropped
+summary: form=logs logs=3 errors=0 info=3

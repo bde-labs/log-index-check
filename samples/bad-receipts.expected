@@ -1,0 +1,13 @@
+tx-mismatch error: log[1] transactionIndex 3; receipt[0] has 1
+tx-order error: receipt[1] transactionIndex 0 after 1
+wrong-block error: log[2] blockNumber 17; block number is 16
+wrong-block error: log[2] blockHash differs from the block hash
+log-index-gap error: missing logIndex 1
+tail-unverifiable info: numbering cannot show a missing log after the last one
+receipt-bloom-mismatch error: receipt[0]: stated bloom lacks 3 bits the logs set and has 0 bits no log sets
+receipt-bloom-mismatch error: receipt[1]: stated bloom lacks 6 bits the logs set and has 0 bits no log sets
+block-bloom-mismatch error: block: block bloom lacks 3 bits the logs set and has 0 bits no log sets
+bloom-power info: block: 2 of 3 logs would not change this bloom if dropped
+bloom-power info: receipt[0]: 0 of 2 logs would not change this bloom if dropped
+bloom-power info: receipt[1]: 0 of 1 logs would not change this bloom if dropped
+summary: form=receipts logs=3 receipts=2 errors=8 info=4

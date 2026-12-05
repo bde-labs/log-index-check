@@ -1,0 +1,11 @@
+bad-hex error: block number: not a hex quantity (0x0, or 0x and lowercase hex digits with no leading zero)
+bad-size error: block logsBloom: 255 bytes; 256 expected
+bad-size error: log[0] address: 19 bytes; 20 expected
+bad-size error: log[1] topics: 5 topics; at most 4
+bad-hex error: log[2] topics[0]: not 0x and an even number of lowercase hex digits
+bad-hex error: log[2] data: not 0x and an even number of lowercase hex digits
+bad-hex error: log[2] logIndex: not a hex quantity (0x0, or 0x and lowercase hex digits with no leading zero)
+log-index-skipped info: numbering checks need every logIndex to be a hex quantity
+tail-unverifiable info: numbering cannot show a missing log after the last one
+bloom-skipped info: bloom and power checks need valid addresses, topics and blooms
+summary: form=logs logs=3 errors=7 info=3
